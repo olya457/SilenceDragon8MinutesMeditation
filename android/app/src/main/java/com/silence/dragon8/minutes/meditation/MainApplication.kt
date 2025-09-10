@@ -1,4 +1,4 @@
-package com.silencedragon8minutesmeditation
+package com.silence.dragon8.minutes.meditation
 
 import android.app.Application
 import com.facebook.react.PackageList

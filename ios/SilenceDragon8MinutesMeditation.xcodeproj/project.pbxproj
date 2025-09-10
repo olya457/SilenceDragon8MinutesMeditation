@@ -10,6 +10,9 @@
 		0C80B921A6F3F58F76C31292 /* libPods-SilenceDragon8MinutesMeditation.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-SilenceDragon8MinutesMeditation.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		656AB78ED6E1BF1E0841A7E4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		6F3DE7442E6F6437003A56C1 /* break_routine.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6F3DE7422E6F6437003A56C1 /* break_routine.mp3 */; };
+		6F3DE7452E6F6437003A56C1 /* calm_soul.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6F3DE7432E6F6437003A56C1 /* calm_soul.mp3 */; };
+		6F3DE7472E6F6448003A56C1 /* focus_energy.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6F3DE7462E6F6448003A56C1 /* focus_energy.mp3 */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
@@ -22,6 +25,9 @@
 		3B4392A12AC88292D35C810B /* Pods-SilenceDragon8MinutesMeditation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SilenceDragon8MinutesMeditation.debug.xcconfig"; path = "Target Support Files/Pods-SilenceDragon8MinutesMeditation/Pods-SilenceDragon8MinutesMeditation.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-SilenceDragon8MinutesMeditation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SilenceDragon8MinutesMeditation.release.xcconfig"; path = "Target Support Files/Pods-SilenceDragon8MinutesMeditation/Pods-SilenceDragon8MinutesMeditation.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-SilenceDragon8MinutesMeditation.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-SilenceDragon8MinutesMeditation.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F3DE7422E6F6437003A56C1 /* break_routine.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = break_routine.mp3; sourceTree = "<group>"; };
+		6F3DE7432E6F6437003A56C1 /* calm_soul.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = calm_soul.mp3; sourceTree = "<group>"; };
+		6F3DE7462E6F6448003A56C1 /* focus_energy.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = focus_energy.mp3; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = SilenceDragon8MinutesMeditation/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = SilenceDragon8MinutesMeditation/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
@@ -47,6 +53,9 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				6F3DE7422E6F6437003A56C1 /* break_routine.mp3 */,
+				6F3DE7432E6F6437003A56C1 /* calm_soul.mp3 */,
+				6F3DE7462E6F6448003A56C1 /* focus_energy.mp3 */,
 			);
 			name = SilenceDragon8MinutesMeditation;
 			sourceTree = "<group>";
@@ -159,8 +168,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				6F3DE7472E6F6448003A56C1 /* focus_energy.mp3 in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				656AB78ED6E1BF1E0841A7E4 /* PrivacyInfo.xcprivacy in Resources */,
+				6F3DE7442E6F6437003A56C1 /* break_routine.mp3 in Resources */,
+				6F3DE7452E6F6437003A56C1 /* calm_soul.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,8 +287,13 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = SilenceDragon8MinutesMeditation;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Debug;
@@ -302,7 +319,12 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = SilenceDragon8MinutesMeditation;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Release;

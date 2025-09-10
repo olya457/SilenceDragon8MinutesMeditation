@@ -1,4 +1,4 @@
-package com.silencedragon8minutesmeditation
+package com.silence.dragon8.minutes.meditation
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
