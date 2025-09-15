@@ -1,19 +1,19 @@
 workflows:
   sample-workflow:
-    name: Crovvn King of Survival
+    name: Dragon LuckMind Calm 8 Min
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: Crovvn King of Survival
+      app_store_connect: Dragon LuckMind Calm 8 Min
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.xvfovvnidn.dgofurvival
+        bundle_identifier: com.rafdhgon.uckndlmin
       vars:
-        APP_STORE_APPLE_ID: 6752038808
-        BUNDLE_ID: 'com.xvfovvnidn.dgofurvival'
-        XCODE_WORKSPACE: 'CrovvnKingofSurvival.xcworkspace'
-        XCODE_SCHEME: 'CrovvnKingofSurvival'
+        APP_STORE_APPLE_ID: 6752562877
+        BUNDLE_ID: 'com.rafdhgon.uckndlmin'
+        XCODE_WORKSPACE: 'SilenceDragon8MinutesMeditation.xcworkspace'
+        XCODE_SCHEME: 'SilenceDragon8MinutesMeditation'
     scripts:
       - name: Install node modules
         script: |
@@ -50,4 +50,4 @@ workflows:
       app_store_connect:
         auth: integration
         submit_to_app_store: true
-        copyright: Tavion Opyray
+        copyright: Simhoni Yossef
